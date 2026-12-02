@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SPORT PULSE — спорт түрін таңдауға арналған интерактивті онлайн диагностика және ресурстар жинағы.">
+<meta name="theme-color" content="#101b2d">
+<title>SPORT PULSE — Өзіңе сай спортты таңда</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap');
+:root{--bg:#0b1423;--panel:#111f33;--panel2:#172940;--text:#f4f7fb;--muted:#a8b6c9;--lime:#c7f36b;--cyan:#62d6d0;--line:rgba(255,255,255,.1);--shadow:0 24px 70px rgba(0,0,0,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.6}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:1px}.brand-mark{width:37px;height:37px;border-radius:12px;background:var(--lime);color:#142033;display:grid;place-items:center;font-size:20px;font-weight:900}.brand span{font-family:Unbounded,sans-serif;font-size:14px}.navlinks{display:flex;gap:28px}.navlinks a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--lime)}.nav-cta,.btn{border:0;border-radius:14px;background:var(--lime);color:#172033;padding:13px 20px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.hero{padding:78px 0 68px;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{color:var(--lime);font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h1{font:700 clamp(38px,5.5vw,68px)/1.12 Unbounded,sans-serif;letter-spacing:-2.5px;margin:18px 0}.hero h1 em{font-style:normal;color:var(--lime)}.hero p{color:var(--muted);max-width:570px;font-size:16px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}.hero-note{margin-top:22px;color:#7f91a9;font-size:12px}.hero-art{position:relative;min-height:410px;border-radius:30px;overflow:hidden;background:linear-gradient(145deg,#1c3b50,#16243c 55%,#293d2a);box-shadow:var(--shadow);padding:28px}.hero-art:before{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(199,243,107,.35);border-radius:50%;right:-65px;top:15px;box-shadow:0 0 0 35px rgba(199,243,107,.04),0 0 0 75px rgba(199,243,107,.035)}.art-label{position:relative;z-index:1;color:var(--lime);font-size:11px;letter-spacing:2px;font-weight:800}.runner{position:absolute;inset:60px 20px 0;display:grid;place-items:center;font-size:clamp(130px,20vw,220px);filter:drop-shadow(0 20px 20px #07101d)}.stat-card{position:absolute;z-index:2;bottom:25px;left:25px;background:rgba(8,19,32,.82);border:1px solid var(--line);backdrop-filter:blur(12px);border-radius:17px;padding:14px 18px}.stat-card strong{display:block;color:var(--lime);font:600 25px Unbounded}.stat-card small{color:var(--muted)}.floating{position:absolute;right:24px;bottom:75px;background:var(--lime);color:#142033;padding:12px 16px;border-radius:15px;font-size:12px;font-weight:800;transform:rotate(5deg)}section{padding:70px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}.section-head h2{font:600 clamp(25px,3vw,38px) Unbounded;margin:9px 0}.section-head p{max-width:430px;color:var(--muted);font-size:14px}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:21px}.feature .ico{font-size:27px}.feature h3{font-size:17px;margin:15px 0 7px}.feature p{color:var(--muted);font-size:13px;margin:0}.quiz-section{background:#0e1b2c;border-block:1px solid var(--line)}.quiz-shell{display:grid;grid-template-columns:300px 1fr;gap:25px}.quiz-aside{background:linear-gradient(160deg,#1a3346,#142339);border-radius:24px;padding:26px;min-height:300px}.quiz-aside h3{font:600 20px Unbounded;margin:12px 0}.quiz-aside p{color:var(--muted);font-size:13px}.progress{height:7px;background:#34445a;border-radius:20px;overflow:hidden;margin:25px 0 8px}.progress span{height:100%;display:block;width:0;background:var(--lime);transition:.3s}.progress-label{font-size:12px;color:var(--muted)}.quiz-card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:30px}.quiz-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;font-weight:800}.question{font:600 clamp(20px,3vw,27px) Unbounded;line-height:1.35;margin:27px 0 22px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:11px}.answer{background:#192b42;border:1px solid var(--line);color:var(--text);border-radius:15px;padding:16px;text-align:left;min-height:65px;font-size:13px;font-weight:700;transition:.18s}.answer:hover{border-color:var(--lime);background:#20374b}.answer.selected{border-color:var(--lime);background:#293b35;box-shadow:inset 0 0 0 1px var(--lime)}.quiz-controls{display:flex;justify-content:space-between;margin-top:24px;gap:12px}.btn:disabled{opacity:.35;cursor:not-allowed;transform:none}.btn.dark{background:#263950;color:var(--text)}.result{display:none}.result.show{display:block}.result-head{background:linear-gradient(110deg,#263e39,#1b3447);border:1px solid rgba(199,243,107,.28);padding:26px;border-radius:20px;margin-bottom:18px}.result-head h3{font:600 25px Unbounded;margin:8px 0}.result-head p{color:#c0cedb;margin:0}.result-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.sport-card{background:#192b42;border:1px solid var(--line);border-radius:18px;padding:20px}.sport-card .sport-icon{font-size:30px}.sport-card h4{margin:8px 0 5px;font-size:17px}.sport-card p{font-size:12px;color:var(--muted);margin:6px 0}.scorebar{height:6px;background:#34465b;border-radius:10px;margin:13px 0 5px;overflow:hidden}.scorebar span{display:block;height:100%;background:var(--lime)}.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.resource{border-radius:20px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}.resource-top{height:115px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#244459,#1d302e)}.resource-body{padding:19px}.resource h3{margin:0 0 7px;font-size:16px}.resource p{color:var(--muted);font-size:12px;margin:0 0 10px}.tag{display:inline-block;color:var(--lime);font-size:10px;font-weight:800;letter-spacing:.7px;background:rgba(199,243,107,.1);padding:5px 8px;border-radius:7px}.safety{background:#18283b;border:1px solid var(--line);border-radius:22px;padding:25px;display:flex;gap:18px;align-items:flex-start}.safety .ico{font-size:28px}.safety p{margin:5px 0 0;color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);padding:30px 0;color:#8191a5;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.hidden{display:none!important}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:55px 0;gap:30px}.hero-art{min-height:320px}.quiz-shell{grid-template-columns:1fr}.quiz-aside{min-height:auto}.feature-grid,.resource-grid{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-bottom:0}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1160px)}.nav{height:70px}.nav-cta{padding:10px 13px;font-size:12px}.hero h1{letter-spacing:-1.5px}.hero-art{min-height:285px}.runner{font-size:145px}.feature-grid,.resource-grid,.result-list{grid-template-columns:1fr}.quiz-card{padding:20px}.answers{grid-template-columns:1fr}.answer{min-height:57px}.quiz-aside{padding:20px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand"><div class="brand-mark">S</div><span>SPORT PULSE</span></div>
+  <nav class="navlinks"><a href="#about">Жоба туралы</a><a href="#diagnosis">Диагностика</a><a href="#resources">Спорт ресурстары</a></nav>
+  <a class="nav-cta" href="#diagnosis">Тест тапсыру ↗</a>
+</header>
+<main>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">ӨЗ ҚОЗҒАЛЫСЫҢДЫ ТАП · 2026</div>
+    <h1>ӨЗІҢЕ САЙ<br><em>СПОРТТЫ</em><br>ТАП.</h1>
+    <p>Қызығушылығыңды, дене қабілеттеріңді және қалауыңды ескеріп, саған сәйкес спорт бағыттарын анықта. Бірнеше минут — жаңа мүмкіндіктерге алғашқы қадам.</p>
+    <div class="hero-actions"><a class="btn" href="#diagnosis">Диагностиканы бастау <span>→</span></a><a class="btn secondary" href="#resources">Спорттарды шолу</a></div>
+    <div class="hero-note">15 сұрақ · Жеке ұсыныстар · Тегін онлайн диагностика</div>
+  </div>
+  <div class="hero-art"><div class="art-label">FIND YOUR GAME / 01</div><div class="runner">🏃‍♂️</div><div class="stat-card"><strong>15</strong><small>сұрақ арқылы өз бағытыңды анықта</small></div><div class="floating">MOVE YOUR WAY ✦</div></div>
+</div>
+<section id="about" class="wrap">
+  <div class="section-head"><div><div class="eyebrow">НЕ ҮШІН ҚАЖЕТ?</div><h2>Спортты саналы таңда.</h2></div><p>Дұрыс таңдау жасау үшін тек күш немесе жылдамдық емес, қызығушылық, денсаулық жағдайы және жаттығу мүмкіндігі де маңызды.</p></div>
+  <div class="feature-grid">
+    <article class="feature"><div class="ico">🎯</div><h3>Жеке қызығушылық</h3><p>Өзіңе ұнайтын қозғалыс түрін анықтап, тұрақты айналысуға ынта қалыптастыр.</p></article>
+    <article class="feature"><div class="ico">⚡</div><h3>Дене қасиеттері</h3><p>Жылдамдық, күш, төзімділік және үйлесімділікке бейім бағыттарды қарастыр.</p></article>
+    <article class="feature"><div class="ico">🤝</div><h3>Өмір салты мен орта</h3><p>Командалық не жеке форматты, қолжетімді секцияларды және жаттығу уақытын ескер.</p></article>
+  </div>
+</section>
+<section class="quiz-section" id="diagnosis">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">ОНЛАЙН ДИАГНОСТИКА</div><h2>Саған қай спорт сай?</h2></div><p>Әр сұраққа өзіңе ең жақын жауапты таңда. Соңында бірнеше бағыт бойынша ұсыныс аласың.</p></div>
+  <div class="quiz-shell">
+   <aside class="quiz-aside"><div class="eyebrow">SPORT PULSE / TEST</div><h3>Өзіңді таны. Бағытыңды таңда.</h3><p>Жауаптарың төрт негізгі бағыт бойынша есептеледі: жылдамдық, күш, төзімділік және үйлесімділік.</p><div class="progress"><span id="progressFill"></span></div><div class="progress-label" id="progressLabel">0 / 15 сұрақ</div></aside>
+   <div class="quiz-card" id="quizCard">
+    <div class="quiz-top"><span id="qNumber">СҰРАҚ 01 / 15</span><span>БІР ЖАУАПТЫ ТАҢДА</span></div>
+    <div class="question" id="questionText">Қандай спорт түрі саған көбірек қызық?</div>
+    <div class="answers" id="answers"></div>
+    <div class="quiz-controls"><button class="btn dark" id="prevBtn" disabled>← Артқа</button><button class="btn" id="nextBtn" disabled>Келесі →</button></div>
+   </div>
+   <div class="quiz-card result" id="resultCard">
+    <div class="result-head"><div class="eyebrow">СЕНІҢ НӘТИЖЕҢ</div><h3 id="resultTitle">Саған ұсынылатын бағыттар</h3><p id="resultText"></p></div>
+    <div class="result-list" id="resultList"></div>
+    <div class="quiz-controls"><button class="btn dark" id="restartBtn">↻ Қайта тапсыру</button><button class="btn" onclick="window.print()">Нәтижені сақтау ↗</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="resources" class="wrap">
+ <div class="section-head"><div><div class="eyebrow">РЕСУРСТАР ЖИНАҒЫ</div><h2>Қозғалысты баста.</h2></div><p>Төмендегі спорт түрлері бойынша бастапқы бағыт пен қауіпсіздікке қатысты негізгі ұсыныстар берілген.</p></div>
+ <div class="resource-grid">
+  <article class="resource"><div class="resource-top">🏃</div><div class="resource-body"><span class="tag">ЖЫЛДАМДЫҚ</span><h3>Жеңіл атлетика</h3><p>Жүгіру, секіру және лақтыру жаттығулары арқылы жылдамдық пен төзімділікті дамытады.</p><p><b>Бастау:</b> 5–10 минут жеңіл жүру, буындарды қыздыру, қысқа қашықтыққа жеңіл жүгіру.</p><p><b>Қауіпсіздік:</b> Жүгіру алдында қыздырын, ыңғайлы аяқкиім ки және жүктемені біртіндеп арттыр.</p></div></article>
+  <article class="resource"><div class="resource-top">⚽</div><div class="resource-body"><span class="tag">КОМАНДАЛЫҚ</span><h3>Футбол</h3><p>Жылдамдықты, ептілікті, төзімділікті және командалық әрекетті дамытады.</p><p><b>Бастау:</b> Допты табанмен жүргізу, қысқа пас беру, жеңіл қозғалыс жаттығулары.</p><p><b>Қауіпсіздік:</b> Ойын алаңының жағдайын тексер, қыздырын және ережені сақта.</p></div></article>
+  <article class="resource"><div class="resource-top">🏀</div><div class="resource-body"><span class="tag">ҮЙЛЕСІМДІЛІК</span><h3>Баскетбол</h3><p>Қимыл үйлесімділігін, реакцияны, секіру қабілетін және командалық байланысты жетілдіреді.</p><p><b>Бастау:</b> Допты орнында алып жүру, жақын қашықтықтан лақтыру.</p><p><b>Қауіпсіздік:</b> Аяқкиімнің табаны таймайтынын тексер, секіруден кейін дұрыс қонуды үйрен.</p></div></article>
+  <article class="resource"><div class="resource-top">🏐</div><div class="resource-body"><span class="tag">КОМАНДАЛЫҚ</span><h3>Волейбол</h3><p>Реакцияны, секіруді, дәлдікті және топпен әрекет етуді дамытады.</p><p><b>Бастау:</b> Допты жоғарыдан және төменнен қабылдаудың жеңіл жаттығулары.</p><p><b>Қауіпсіздік:</b> Саусақ пен иықты қыздыр, ойын кезінде арақашықтықты сақта.</p></div></article>
+  <article class="resource"><div class="resource-top">🤼</div><div class="resource-body"><span class="tag">КҮШ ЖӘНЕ ТЕХНИКА</span><h3>Күрес</h3><p>Күшті, тепе-теңдікті, икемділікті және тактикалық ойлауды дамытады.</p><p><b>Бастау:</b> Жаттықтырушы бақылауымен жалпы дене дайындығы мен қауіпсіз қозғалыс негіздері.</p><p><b>Қауіпсіздік:</b> Әдістерді өз бетіңше қайталама; тек маман бақылауымен және арнайы төсеніште жаттық.</p></div></article>
+  <article class="resource"><div class="resource-top">🏊</div><div class="resource-body"><span class="tag">ТӨЗІМДІЛІК</span><h3>Жүзу</h3><p>Жалпы төзімділікті, тыныс алуды үйлестіруді және қозғалыс дағдыларын дамытады.</p><p><b>Бастау:</b> Бассейнде нұсқаушымен танысу, суда қауіпсіз қозғалу негіздері.</p><p><b>Қауіпсіздік:</b> Ешқашан жалғыз жүзбе, бассейн ережесін сақта және нұсқаушыны тыңда.</p></div></article>
+  <article class="resource"><div class="resource-top">🏸</div><div class="resource-body"><span class="tag">ЕПТІЛІК</span><h3>Бадминтон</h3><p>Реакцияны, жылдамдықты, дәлдікті және қимыл үйлесімділігін дамытады.</p><p><b>Бастау:</b> Ракетканы ұстау, воланды жай қағып алу, алаңда қозғалу.</p><p><b>Қауіпсіздік:</b> Ойын алаңында кедергі жоқтығын тексер, қыздыру жаттығуын орында.</p></div></article>
+  <article class="resource"><div class="resource-top">🚴</div><div class="resource-body"><span class="tag">ТӨЗІМДІЛІК</span><h3>Велоспорт</h3><p>Аэробтық төзімділікті, аяқ бұлшықеттерінің жұмысын және тепе-теңдікті дамытады.</p><p><b>Бастау:</b> Қауіпсіз, тегіс алаңда велосипедті басқаруды үйрену.</p><p><b>Қауіпсіздік:</b> Дулыға ки, тежегішті тексер және жол қозғалысы ережесін сақта.</p></article>
+  <article class="resource"><div class="resource-top">🏓</div><div class="resource-body"><span class="tag">РЕАКЦИЯ</span><h3>Үстел теннисі</h3><p>Реакцияны, дәлдікті, зейінді және қол-көз үйлесімділігін дамытады.</p><p><b>Бастау:</b> Ракетканы ұстау, допты үстелде жай соғу, негізгі тұрыс.</p><p><b>Қауіпсіздік:</b> Айналада бос кеңістік болсын, үстел мен еденнің тұрақтылығын тексер.</p></article>
+  <article class="resource"><div class="resource-top">💪</div><div class="resource-body"><span class="tag">КҮШ</span><h3>Жалпы дене дайындығы</h3><p>Күшті, икемділікті және қозғалыс дағдыларын кешенді дамытуға бағытталған.</p><p><b>Бастау:</b> Дене салмағымен орындалатын жеңіл отырып-тұру, қабырғаға сүйеніп итерілу, созылу.</p><p><b>Қауіпсіздік:</b> Техниканы дұрыс орында, ауыр салмаққа асықпа және демалысқа уақыт бөл.</p></div></article>
+ </div>
+</section>
+<section class="wrap">
+ <div class="safety"><div class="ico">🛡️</div><div><b>Маңызды ескерту</b><p>SPORT PULSE диагностикасы — спорттық қызығушылық пен жалпы бейімділікті бағдарлауға арналған ақпараттық құрал. Ол медициналық тексеруді, диагнозды немесе дәрігер кеңесін алмастырмайды. Денсаулыққа қатысты шектеу болса, спортты бастамас бұрын ата-анаңмен, дәрігермен және білікті жаттықтырушымен кеңес. Нәтиже нақты спорттық қабілетті немесе болашақ жетістікті кепілдемейді.</p></div></div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div class="brand"><div class="brand-mark">S</div><span>SPORT PULSE</span></div><div>Оқу жобасы · Онлайн диагностика және ресурстар жинағы</div><div>© 2026 SPORT PULSE</div></div></footer>
+<script>
+const questions=[
+ {q:"Қандай спорт түрі саған көбірек қызық?",a:[["Жүгіру, жылдам қозғалу","speed"],["Күш пен қарсыласу","strength"],["Ұзақ уақыт бірқалыпты жаттығу","endurance"],["Доппен ойнау, дәл қимылдау","coordination"]]},
+ {q:"Қай қасиетіңді көбірек дамытқың келеді?",a:[["Жылдамдық","speed"],["Күш","strength"],["Төзімділік","endurance"],["Ептілік пен үйлесімділік","coordination"]]},
+ {q:"Қандай жаттығу саған қызығырақ?",a:[["Қысқа қашықтыққа жүгіру","speed"],["Дене күшіне арналған жаттығулар","strength"],["Ұзақ жүру немесе жүзу","endurance"],["Доппен және ракеткамен жаттығу","coordination"]]},
+ {q:"Спортты қандай форматта ұнатасың?",a:[["Жеке, нәтижемді өзім бақылаймын","speed"],["Жеке күшімді сынағым келеді","strength"],["Өз қарқыныммен ұзақ жаттыққым келеді","endurance"],["Командамен немесе жұппен","coordination"]]},
+ {q:"Қозғалыс кезінде саған не ұнайды?",a:[["Тез әрекет ету","speed"],["Қарсылықты жеңу","strength"],["Ұзақ уақыт белсенді болу","endurance"],["Дәлдік пен шапшаң шешім","coordination"]]},
+ {q:"Қай спорттық орта саған ыңғайлы?",a:[["Ашық алаң, жүгіру жолы","speed"],["Арнайы спорт залы","strength"],["Бассейн немесе ұзақ бағыт","endurance"],["Ойын алаңы немесе спорт залы","coordination"]]},
+ {q:"Жаттығуда қандай мақсат маңызды?",a:[["Жылдам әрі шапшаң болу","speed"],["Күш пен дене дайындығын дамыту","strength"],["Ұзақ белсенділікті сақтау","endurance"],["Қимылды дәл және үйлесімді орындау","coordination"]]},
+ {q:"Қай әрекет саған табиғи түрде жақын?",a:[["Қысқа уақытта тез қозғалу","speed"],["Заттарды көтеру не итеру секілді күш жұмысы","strength"],["Ұзақ серуендеу, бірқалыпты қозғалыс","endurance"],["Допты қағып алу, нысанаға дәлдеу","coordination"]]},
+ {q:"Жарыста қайсысы саған қызық?",a:[["Уақыт пен жылдамдық бойынша жарысу","speed"],["Күш пен техника сайысы","strength"],["Қашықтықты еңсеру","endurance"],["Командалық тактика мен дәлдік","coordination"]]},
+ {q:"Аптасына қанша рет жаттығуға уақыт бөле аласың?",a:[["1–2 рет, қысқа жаттығулар","speed"],["2–3 рет, залдағы жаттығулар","strength"],["Бірнеше рет, бірқалыпты жаттығу","endurance"],["2–3 рет, топтық сабақтар","coordination"]]},
+ {q:"Қандай спорт құралын қолданған ұнайды?",a:[["Секіртпе немесе жүгіру жолы","speed"],["Жаттығу жабдықтары","strength"],["Велосипед немесе жүзу құралдары","endurance"],["Доп, ракетка","coordination"]]},
+ {q:"Қандай ортада жаттыққың келеді?",a:[["Жеке немесе шағын топта","speed"],["Жаттықтырушы бақылауындағы залда","strength"],["Ашық ауада не бассейнде","endurance"],["Командамен бірге","coordination"]]},
+ {q:"Спорт секциясын таңдағанда не маңызды?",a:[["Жүгіру жолы жақын болуы","speed"],["Күш жаттығуларына арналған жабдық","strength"],["Бассейн, веложол немесе жүгіру бағыты","endurance"],["Команда, алаң және серіктестер","coordination"]]},
+ {q:"Қай қимыл түрі саған көбірек ұнайды?",a:[["Жылдам үдеу, қысқа қозғалыс","speed"],["Қарсылықпен жұмыс істеу","strength"],["Ұзақ әрі ырғақты қозғалыс","endurance"],["Бағытты тез өзгерту, дәл қимыл","coordination"]]},
+ {q:"Денсаулыққа байланысты спортпен айналысуға шектеу немесе күмән бар ма?",a:[["Белгілі шектеу жоқ","health_clear"],["Нақты білмеймін, алдымен кеңес алғым келеді","health_check"],["Иә, кейбір жүктемелерге шектеу бар","health_limit"],["Қауіпсіз бағытты маманмен бірге таңдағым келеді","health_support"]]}
+];
+const labels={speed:"Жылдамдық пен ептілік",strength:"Күш пен қуат",endurance:"Төзімділік",coordination:"Үйлесімділік және командалық қабілет"};
+const sports={
+ speed:[["🏃","Жеңіл атлетика","Қысқа қашықтыққа жүгіру, секіру және қозғалыс жылдамдығын дамыту."],["⚽","Футбол","Жылдамдықты, төзімділікті және алаңда тез шешім қабылдауды қажет етеді."],["🏸","Бадминтон","Жылдам реакция мен бағытты тез өзгертуді дамытады."]],
+ strength:[["🤼","Күрес","Күшті, тепе-теңдікті және техникалық дағдыларды дамытады."],["💪","Жалпы дене дайындығы","Күш пен қозғалыс сапаларын қауіпсіз, біртіндеп дамытуға мүмкіндік береді."],["🏋️","Ауыр атлетика","Техника мен арнайы дайындықты қажет ететін күш спорты; тек маман бақылауымен басталады."]],
+ endurance:[["🏊","Жүзу","Төзімділік пен тыныс алу-қозғалыс үйлесімін жетілдіреді."],["🚴","Велоспорт","Бірқалыпты қозғалыс арқылы жалпы төзімділікті дамытады."],["🏃","Ұзақ қашықтыққа жүгіру","Жүктемені біртіндеп арттыру арқылы төзімділікті қалыптастырады."]],
+ coordination:[["🏐","Волейбол","Допты қабылдау, дәлдік және командалық әрекетті дамытады."],["🏀","Баскетбол","Қимыл үйлесімділігі, реакция және кеңістікті бағдарлау қабілетін жетілдіреді."],["🏓","Үстел теннисі","Зейін, дәлдік және қол-көз үйлесімділігін дамытады."]]
+};
+let current=0,answers=Array(questions.length).fill(null);
+const $=id=>document.getElementById(id);
+function render(){
+ const q=questions[current];$("qNumber").textContent=`СҰРАҚ ${String(current+1).padStart(2,"0")} / 15`;$("questionText").textContent=q.q;
+ $("answers").innerHTML="";q.a.forEach((a,i)=>{let b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.textContent=a[0];b.onclick=()=>{answers[current]=i;render()};$("answers").appendChild(b)});
+ $("prevBtn").disabled=current===0;$("nextBtn").disabled=answers[current]===null;$("nextBtn").textContent=current===14?"Нәтижені көру →":"Келесі →";
+ $("progressFill").style.width=(current/15*100)+"%";$("progressLabel").textContent=`${current} / 15 сұрақ`;
+}
+function showResults(){
+ const scores={speed:0,strength:0,endurance:0,coordination:0};
+ answers.forEach((v,i)=>{if(v!==null && i < 14)scores[questions[i].a[v][1]]+=1});
+ const sorted=Object.entries(scores).sort((a,b)=>b[1]-a[1]);
+ $("quizCard").classList.add("hidden");$("resultCard").classList.add("show");
+ $("resultTitle").textContent="Саған ұсынылатын спорт бағыттары";
+ const healthChoice=questions[14].a[answers[14]][1];
+ const healthNote=healthChoice==="health_clear"?"Денсаулық бойынша шектеу көрсетілмеді. Дегенмен жаттығуды біртіндеп баста.":"Денсаулыққа қатысты шектеу немесе күмән белгіленді. Жаңа спортты бастамас бұрын дәрігермен және білікті жаттықтырушымен кеңес.";
+ $("resultText").textContent=`Негізгі бағытың: ${labels[sorted[0][0]]}. ${healthNote} Ұсыныстар бағдарлық сипатта.`;
+ $("resultList").innerHTML="";
+ sorted.forEach(([key,val],idx)=>{
+  let card=document.createElement("article");card.className="sport-card";
+  card.innerHTML=`<div class="sport-icon">${["⚡","💪","🫀","🎯"][["speed","strength","endurance","coordination"].indexOf(key)]}</div><h4>${labels[key]}</h4><p>${idx===0?"Негізгі ұсыныс":idx===1?"Қосымша ұсыныс":"Қарастыруға болатын бағыт"}</p><div class="scorebar"><span style="width:${val/14*100}%"></span></div><p><b>${val} / 14 ұпай</b></p><p><b>Спорт мысалдары:</b> ${sports[key].map(s=>s[1]).join(", ")}</p><p>${sports[key][0][2]}</p>`;
+  $("resultList").appendChild(card);
+ });
+ $("progressFill").style.width="100%";$("progressLabel").textContent="15 / 15 сұрақ";
+}
+$("nextBtn").onclick=()=>{if(current<14){current++;render()}else showResults()};
+$("prevBtn").onclick=()=>{if(current>0){current--;render()}};
+$("restartBtn").onclick=()=>{current=0;answers=Array(questions.length).fill(null);$("resultCard").classList.remove("show");$("quizCard").classList.remove("hidden");render()};
+render();
+</script>
+</body></html>
